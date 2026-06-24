@@ -1,0 +1,16 @@
+# Secrets — ne JAMAIS pousser la cle Vexa
+api_key.txt
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Config locale Claude Code
+.claude/
